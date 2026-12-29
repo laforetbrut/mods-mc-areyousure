@@ -108,7 +108,7 @@ icon = "key"
   [[section.item]]
   icon = "flag"
   name.en = "Pick your victims"
-  text.en = "<code>/areyousure only &lt;players&gt;</code> targets just them."
+  text.en = "<code>/areyousure only</code> with their names asks just them."
 
   [[section.item]]
   icon = "gear"

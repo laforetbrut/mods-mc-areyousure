@@ -27,8 +27,8 @@
 
 <div align="center" style="text-align:center">
 <h3><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/title-admin.png" alt="For Server Admins" width="800"></h3>
-<p><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/icons/shield.png" alt="" width="32"> <span style="color:#f2453d;font-size:18px"><strong>On or off:</strong></span> <code>/areyousure&nbsp;enable</code> or <code>disable</code>, for everyone at once.</p>
-<p><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/icons/flag.png" alt="" width="32"> <span style="color:#f2453d;font-size:18px"><strong>Pick your victims:</strong></span> <code>/areyousure&nbsp;only&nbsp;&lt;players&gt;</code> targets just them.</p>
+<p><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/icons/shield.png" alt="" width="32"> <span style="color:#f2453d;font-size:18px"><strong>On or off:</strong></span> <code>/areyousure enable</code> or <code>disable</code>, for everyone at once.</p>
+<p><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/icons/flag.png" alt="" width="32"> <span style="color:#f2453d;font-size:18px"><strong>Pick your victims:</strong></span> <code>/areyousure only</code> with their names asks just them.</p>
 <p><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/icons/gear.png" alt="" width="32"> <span style="color:#f2453d;font-size:18px"><strong>Tune it:</strong></span> code length from 3 to 10, pass timeout, a captcha on demand with <code>challenge</code>.</p>
 </div>
 
