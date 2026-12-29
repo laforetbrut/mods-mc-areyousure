@@ -44,6 +44,7 @@
 <p>&nbsp;</p>
 <h3><span style="font-size:24px;color:#e5e5e5"><strong>Join the Adventure</strong></span></h3>
 <p>Discover our other mods on the Arcadia modpack: industry, magic and exploration.</p>
+<p><a href="https://arcadia-echoes-of-power.fr/"><img src="https://team-arcadia.github.io/images/shared/arcadia-v2/server.gif" alt="Arcadia V2: Echoes of Power" width="800"></a></p>
 <p><a href="https://arcadia-echoes-of-power.fr/"><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-extra-1-en.png" alt="Play now: Arcadia" width="198"></a></p>
 </div>
 

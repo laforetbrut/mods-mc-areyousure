@@ -136,6 +136,8 @@ badge = { label = "Host with", message = "WabbaNode" }
 shared = true
 title.en = "Join the Adventure"
 text.en = "Discover our other mods on the Arcadia modpack: industry, magic and exploration."
+image = "https://team-arcadia.github.io/images/shared/arcadia-v2/server.gif"
+alt.en = "Arcadia V2: Echoes of Power"
 url = "https://arcadia-echoes-of-power.fr/"
 badge = { label = { en = "Play now", fr = "Jouer" }, message = "Arcadia", icon = "play" }
 
