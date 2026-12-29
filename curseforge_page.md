@@ -1,6 +1,6 @@
 <div align="center" style="text-align:center">
 <p><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/hero.jpg" alt="Are You Sure?: a large red question mark over a ticked captcha box and a mouse pointer" width="800"></p>
-<p><a href="https://discord.gg/xjF8Rtzyd4"><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-discord.png" alt="Discord: Join" width="104"></a> <a href="https://github.com/laforetbrut/mods-mc-areyousure"><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-source.png" alt="Source: GitHub" width="99"></a></p>
+<p><a href="https://vyrriox.arcadia-eop.com/"><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-author.png" alt="Author: vyrriox" width="177"></a> <a href="https://discord.gg/xjF8Rtzyd4"><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-discord.png" alt="Discord: Join" width="104"></a> <a href="https://github.com/laforetbrut/mods-mc-areyousure"><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-source.png" alt="Source: GitHub" width="99"></a></p>
 <p><img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-minecraft.png" alt="Minecraft: 1.21.1 | 26.1.2" width="244"> <img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-loaders.png" alt="Loaders: NeoForge | Forge" width="195"> <img src="https://team-arcadia.github.io/images/mods/areyousure/curseforge/tag-side.png" alt="Side: Client, server optional" width="258"></p>
 </div>
 

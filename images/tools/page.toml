@@ -26,6 +26,7 @@ file = "hero.jpg"
 alt.en = "Are You Sure?: a large red question mark over a ticked captcha box and a mouse pointer"
 
 [links]
+author = { url = "https://vyrriox.arcadia-eop.com/", label = "Author", message = "vyrriox", icon = "smile" }
 discord = "https://discord.gg/xjF8Rtzyd4"
 website = { url = "https://arcadia-echoes-of-power.fr/", label = "Website", message = "Arcadia", icon = "globe" }
 source = "https://github.com/laforetbrut/mods-mc-areyousure"
