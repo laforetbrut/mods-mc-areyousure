@@ -1,3 +1,5 @@
+<p align="center"><img src="Branding/banners/readme-header.jpg" alt="Are You Sure?" width="800"></p>
+
 # Are You Sure?
 
 [![Build](https://github.com/laforetbrut/mods-mc-areyousure/actions/workflows/build.yml/badge.svg)](https://github.com/laforetbrut/mods-mc-areyousure/actions/workflows/build.yml)
