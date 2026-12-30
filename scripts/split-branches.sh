@@ -39,7 +39,7 @@ for target in "${TARGETS[@]}"; do
             dest=${path#"$target/"}
         elif [[ $path == "common/$mc/"* ]]; then
             dest=common/${path#"common/$mc/"}
-        elif [[ $path == common/* || $path == scripts/* ]] || is_target_dir "$path"; then
+        elif [[ $path == common/* || $path == scripts/* || $path == tools/* ]] || is_target_dir "$path"; then
             continue
         else
             dest=$path
