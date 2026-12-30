@@ -4,6 +4,28 @@ All notable changes to Are You Sure? are documented here.
 
 ---
 
+## [1.0.2] - 2026-12-30
+
+### Changed
+
+- **New logo**: made in Blender, shown in the mod list of the game, on the README and on the page of the mod. All the mods of the family now share the same frame.
+
+### Fixed
+
+- **Captcha typing** - The captcha field keeps the keyboard after you click a button, so your next letters are no longer lost.
+- **Captcha readability** - Captcha letters are bigger, and the hint about the pass wraps inside the panel instead of running out of it.
+
+### Modifications
+
+- **Nouveau logo** : fait dans Blender, affiché dans la liste des mods du jeu, sur le README et sur la page du mod. Tous les mods de la famille partagent maintenant le même cadre.
+
+### Corrections
+
+- **Saisie du captcha** - Le champ du captcha garde le clavier après un clic sur un bouton : les lettres suivantes ne sont plus perdues.
+- **Lisibilité du captcha** - Les lettres du captcha sont plus grandes, et l'indication sur le passe revient à la ligne dans le panneau au lieu d'en déborder.
+
+---
+
 ## [1.0.1] - 2026-10-04
 
 ### Changed
