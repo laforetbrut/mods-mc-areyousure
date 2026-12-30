@@ -160,6 +160,16 @@ Les réglages sont sauvegardés par monde dans `<monde>/areyousure.json`.
 Voir [docs/BUILDING.md](docs/BUILDING.md). En bref : `cd neoforge-1.21.1` puis `./gradlew build`.
 Le jar se trouve dans `build/libs/`.
 
+## Documentation
+
+- [Fonctionnement](docs/HOW_IT_WORKS.md)
+- [Compilation](docs/BUILDING.md)
+- [FAQ](docs/FAQ.md)
+- [Contribuer](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+- [Politique de sécurité](SECURITY.md)
+- [Code de conduite](CODE_OF_CONDUCT.md)
+
 ## Licence
 
 [Apache License 2.0](LICENSE)
